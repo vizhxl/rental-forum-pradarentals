@@ -1,0 +1,39 @@
+{
+	"name": "rental-forum",
+	"version": "1.0.0",
+	"description": "Premium car rental comparison platform with 3D interactive visualizations",
+	"private": true,
+	"workspaces": ["apps/web"],
+	"scripts": {
+		"dev:web": "npm --workspace apps/web run dev",
+		"build:web": "npm --workspace apps/web run build",
+		"dev:api": "uvicorn apps.api.main:app --reload --port 8787",
+		"test:web": "npm --workspace apps/web run test",
+		"test:e2e": "npm --workspace apps/web run test:e2e",
+		"lint": "npm --workspace apps/web run lint",
+		"type-check": "npm --workspace apps/web run type-check",
+		"start": "npm run dev:web",
+		"build": "npm run build:web"
+	},
+	"keywords": [
+		"car-rental",
+		"comparison",
+		"3d-visualization",
+		"nextjs",
+		"fastapi",
+		"supabase",
+		"framer-motion",
+		"typescript"
+	],
+	"author": "Rental Forum Team",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/yourusername/rental-forum.git"
+	},
+	"bugs": {
+		"url": "https://github.com/yourusername/rental-forum/issues"
+	},
+	"homepage": "https://github.com/yourusername/rental-forum#readme"
+}
+

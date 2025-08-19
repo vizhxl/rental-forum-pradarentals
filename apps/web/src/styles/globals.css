@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--ring: 0 0% 100%;
+}
+
+@layer base {
+	* {
+		@apply border-white/10;
+	}
+	body {
+		@apply antialiased;
+	}
+}
+
+@layer components {
+	.card {
+		@apply rounded-2xl border bg-white/5 shadow-glass;
+	}
+	.btn-primary {
+		@apply rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-2 font-medium text-white hover:opacity-90;
+	}
+}
+
